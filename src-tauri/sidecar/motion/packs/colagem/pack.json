@@ -1,0 +1,203 @@
+{
+  "id": "colagem",
+  "name": "Colagem",
+  "kit": {
+    "palette": {
+      "bg": ["#162E54", "#0F223F"],
+      "accent": ["#F2A93B", "#4F8EF7"],
+      "text": "#FFFFFF",
+      "shadow": "#0A1222"
+    },
+    "palettes": [
+      {
+        "name": "Azul Editorial",
+        "bg": ["#162E54", "#0F223F"],
+        "accent": ["#F2A93B", "#4F8EF7"],
+        "text": "#FFFFFF",
+        "shadow": "#0A1222"
+      },
+      {
+        "name": "Marrom Kraft",
+        "bg": ["#3B2A20", "#261A13"],
+        "accent": ["#E58F4E", "#C96A3B"],
+        "text": "#FFF8EE",
+        "shadow": "#170F0A"
+      },
+      {
+        "name": "Verde Sálvia",
+        "bg": ["#17382B", "#0F261D"],
+        "accent": ["#84CC6B", "#3BA88C"],
+        "text": "#F6FFF9",
+        "shadow": "#081711"
+      }
+    ],
+    "fonts": {
+      "title": "impact.ttf"
+    },
+    "transitions": [
+      "wipeleft",
+      "slideleft",
+      "circleopen",
+      "zoomin",
+      "pixelize",
+      "radial"
+    ],
+    "maxIntensity": 3,
+    "minScene": 1.5,
+    "transDur": [0.35, 0.8]
+  },
+  "scenes": [
+    {
+      "id": "card_center",
+      "name": "Cartão Central",
+      "intensity": 2,
+      "slots": 1,
+      "minDur": 1.8,
+      "layers": [
+        {
+          "t": "bg",
+          "pattern": "halftone",
+          "drift": [0.004, 0.002],
+          "pieces": 2
+        },
+        {
+          "t": "card",
+          "slot": 0,
+          "x": 0.5,
+          "y": 0.43,
+          "w": 0.68,
+          "h": 0.44,
+          "rot": -3.0,
+          "border": 14,
+          "offset": [16, 18],
+          "enter": { "kind": "pop", "dur": 0.45, "ease": "outBack" },
+          "idle": { "kind": "float", "amp": 0.012 }
+        },
+        {
+          "t": "title",
+          "text": "TÍTULO DE IMPACTO",
+          "style": "strip",
+          "x": 0.5,
+          "y": 0.78,
+          "rot": -3.0,
+          "size": 0.054,
+          "enter": { "kind": "pop", "dur": 0.38, "delay": 0.16, "ease": "outBack" }
+        }
+      ]
+    },
+    {
+      "id": "card_wide",
+      "name": "Cartão Largo",
+      "intensity": 2,
+      "slots": 1,
+      "minDur": 1.8,
+      "layers": [
+        {
+          "t": "bg",
+          "pattern": "halftone",
+          "drift": [-0.003, 0.002],
+          "pieces": 3
+        },
+        {
+          "t": "card",
+          "slot": 0,
+          "x": 0.5,
+          "y": 0.54,
+          "w": 0.84,
+          "h": 0.34,
+          "rot": 2.2,
+          "border": 14,
+          "offset": [16, 18],
+          "enter": { "kind": "slideB", "dur": 0.5, "ease": "outCubic" },
+          "idle": { "kind": "float", "amp": 0.01 }
+        },
+        {
+          "t": "title",
+          "text": "DESTAQUE VISUAL",
+          "style": "strip",
+          "x": 0.5,
+          "y": 0.22,
+          "rot": -2.2,
+          "size": 0.052,
+          "enter": { "kind": "slide", "dur": 0.4, "delay": 0.12, "ease": "outCubic" }
+        }
+      ]
+    },
+    {
+      "id": "split",
+      "name": "Divisão Dupla",
+      "intensity": 3,
+      "slots": 2,
+      "minDur": 2.0,
+      "layers": [
+        {
+          "t": "bg",
+          "pattern": "halftone",
+          "drift": [0.005, -0.002],
+          "pieces": 3
+        },
+        {
+          "t": "card",
+          "slot": 0,
+          "x": 0.32,
+          "y": 0.34,
+          "w": 0.46,
+          "h": 0.28,
+          "rot": -4.0,
+          "border": 12,
+          "offset": [14, 15],
+          "enter": { "kind": "slideL", "dur": 0.42, "ease": "outCubic" },
+          "idle": { "kind": "float", "amp": 0.008 }
+        },
+        {
+          "t": "card",
+          "slot": 1,
+          "x": 0.68,
+          "y": 0.57,
+          "w": 0.46,
+          "h": 0.28,
+          "rot": 3.5,
+          "border": 12,
+          "offset": [14, 15],
+          "enter": { "kind": "pop", "dur": 0.45, "ease": "outBack" },
+          "idle": { "kind": "float", "amp": 0.008 }
+        },
+        {
+          "t": "title",
+          "text": "ANTES E DEPOIS",
+          "style": "box",
+          "x": 0.5,
+          "y": 0.84,
+          "rot": -1.5,
+          "size": 0.048,
+          "enter": { "kind": "pop", "dur": 0.36, "delay": 0.2, "ease": "outBack" }
+        }
+      ]
+    },
+    {
+      "id": "title_only",
+      "name": "Só Título",
+      "intensity": 1,
+      "slots": 0,
+      "minDur": 1.5,
+      "layers": [
+        {
+          "t": "bg",
+          "pattern": "halftone",
+          "drift": [0.004, 0.003],
+          "pieces": 4
+        },
+        {
+          "t": "title",
+          "text": "CAPÍTULO CHAVE",
+          "style": "strip",
+          "x": 0.5,
+          "y": 0.5,
+          "rot": -3.2,
+          "size": 0.072,
+          "enter": { "kind": "pop", "dur": 0.42, "delay": 0.05, "ease": "outBack" }
+        }
+      ]
+    }
+  ]
+}

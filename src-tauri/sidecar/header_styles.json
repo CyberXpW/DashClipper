@@ -1,0 +1,5 @@
+[
+ {"id":"meme","name":"Meme (estilo post)","barPx":420,"barColor":"#FFFFFF","textColor":"#111111","nameColor":"#111111","fontName":"Arial","fontSize":56,"bold":true,"upper":false,"showLogo":true,"showName":true,"logoPx":96,"logoRound":true,"lineColor":null,"linePx":0,"videoFit":"full","pad":40,"nameUpper":false},
+ {"id":"jornal","name":"Jornal (manchete)","barPx":440,"barColor":"#FFFFFF","textColor":"#111111","nameColor":"#C00000","fontName":"Georgia","fontSize":64,"bold":true,"upper":false,"showLogo":true,"showName":true,"logoPx":84,"logoRound":false,"lineColor":"#C00000","linePx":10,"videoFit":"full","pad":40,"nameUpper":true},
+ {"id":"noticia","name":"Página de notícia (com foto)","barPx":600,"barColor":"#FFFFFF","textColor":"#111111","nameColor":"#C00000","fontName":"Georgia","fontSize":54,"bold":true,"upper":false,"showLogo":true,"showName":true,"logoPx":132,"logoRound":true,"lineColor":"#C00000","linePx":8,"videoFit":"full","pad":40,"nameUpper":true}
+]

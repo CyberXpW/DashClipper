@@ -1,0 +1,2 @@
+Coloque fontes .ttf ou .otf personalizadas aqui (ex.: impact.ttf).
+Se esta pasta estiver vazia, o render usa as fontes padrão do Windows e exibe um aviso na UI.

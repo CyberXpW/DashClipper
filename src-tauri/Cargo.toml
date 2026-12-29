@@ -1,0 +1,40 @@
+[package]
+name = "dash-clipper"
+version = "0.2.0"
+description = "Dash Clipper — Editor unificado Dash Dynamics"
+authors = ["Dash Dynamics"]
+edition = "2021"
+
+[lib]
+name = "dash_clipper_lib"
+crate-type = ["lib", "cdylib", "staticlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = ["protocol-asset"] }
+tauri-plugin-notification = "2"
+tauri-plugin-dialog = "2"
+tauri-plugin-shell = "2"
+tauri-plugin-fs = "2"
+rusqlite = { version = "0.31", features = ["bundled"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+chrono = "0.4"
+uuid = { version = "1", features = ["v4"] }
+reqwest = { version = "0.12", features = ["rustls-tls", "json", "stream"], default-features = false }
+base64 = "0.22"
+walkdir = "2"
+sysinfo = "0.32"
+sha2 = "0.10"
+trash = "5"
+rayon = "1"
+
+[profile.dev]
+debug = 0
+codegen-units = 1
+incremental = false
+
+[profile.dev.package."*"]
+debug = 0
