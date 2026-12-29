@@ -173,6 +173,13 @@ pub fn load_settings(app: &AppHandle) -> AppSettings {
             }
         }
     }
+    // A pasta de cache pode ser definida pela variável DASH_DYNAMICS_CACHE_DIR
+    // (definida pelo Launcher ao iniciar o app a partir de uma instalação).
+    if let Ok(v) = std::env::var("DASH_DYNAMICS_CACHE_DIR") {
+        if !v.trim().is_empty() {
+            cfg.cache_dir = v.trim().to_string();
+        }
+    }
     cfg
 }
 
